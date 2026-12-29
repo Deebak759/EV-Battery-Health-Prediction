@@ -1,0 +1,5 @@
+Cell,File,Cycle,Start,End,Discharge_Capacity_Ah,Reason
+CS2_37,CS2_37_9_7_10.xlsx,45.0,2010-09-06 16:48:48,2010-09-06 16:51:48,0.05501371023395052,Incomplete final discharge: short duration and did not reach cutoff voltage.
+CS2_38,CS2_38_9_7_10.xlsx,43.0,2010-09-06 16:48:10,2010-09-06 16:51:40,0.06416436724076391,Incomplete final discharge: short duration and did not reach cutoff voltage.
+CS2_38,CS2_38_12_23_10.xlsx,26.0,2010-12-23 12:39:13,2010-12-23 12:42:13,0.055000840743225865,Incomplete discharge: short duration and did not reach cutoff voltage.
+CS2_38,CS2_38_2_10_11.xlsx,,,,,Duplicate worksheet: identical to CS2_38_2_4_11.xlsx.
