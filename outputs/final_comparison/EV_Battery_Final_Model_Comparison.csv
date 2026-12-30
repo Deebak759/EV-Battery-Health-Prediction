@@ -1,0 +1,5 @@
+Dataset,SOH_Target,Best_Model,MAE,RMSE,R2,Records
+NASA,SOH_Initial,Linear Regression,2.5305,2.9028,0.9294,636
+NASA,SOH_Nominal,Gradient Boosting,3.8236,4.3961,0.804,636
+CALCE,SOH_Initial,Extra Trees,2.6904,3.6298,0.9532,3911
+CALCE,SOH_Rated,Extra Trees,2.7704,3.759,0.9528,3911

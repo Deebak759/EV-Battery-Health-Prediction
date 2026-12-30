@@ -1,0 +1,35 @@
+{
+    "model": "ExtraTreesRegressor",
+    "target": "SOH_Initial",
+    "features": [
+        "Voltage_Mean",
+        "Voltage_Min",
+        "Voltage_Max",
+        "Voltage_Std",
+        "Voltage_Start",
+        "Voltage_End",
+        "Voltage_Drop",
+        "Current_Mean",
+        "Current_Abs_Mean",
+        "Current_Min",
+        "Current_Max",
+        "Current_Std"
+    ],
+    "best_parameters": {
+        "max_depth": null,
+        "max_features": 1.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 5,
+        "n_estimators": 200
+    },
+    "random_state": 42,
+    "training_records": 3911,
+    "batteries": [
+        "CS2_35",
+        "CS2_36",
+        "CS2_37",
+        "CS2_38"
+    ],
+    "validation": "4-fold GroupKFold grouped by Battery_ID",
+    "selection_metric": "MAE"
+}

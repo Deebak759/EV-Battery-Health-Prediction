@@ -1,0 +1,82 @@
+{
+    "dataset": "NASA",
+    "training_records": 636,
+    "batteries": [
+        "B0005",
+        "B0006",
+        "B0007",
+        "B0018"
+    ],
+    "features": [
+        "Ambient_Temperature_C",
+        "Voltage_Mean",
+        "Voltage_Min",
+        "Voltage_Max",
+        "Voltage_Std",
+        "Voltage_Start",
+        "Voltage_End",
+        "Voltage_Drop",
+        "Current_Mean",
+        "Current_Abs_Mean",
+        "Current_Min",
+        "Current_Max",
+        "Current_Std",
+        "Temperature_Mean",
+        "Temperature_Min",
+        "Temperature_Max",
+        "Temperature_Std"
+    ],
+    "validation_used_for_model_selection": "4-fold leave-one-battery-out grouped validation",
+    "training_strategy": "Final refit using all 636 records after model selection",
+    "random_state": 42,
+    "models": {
+        "SOH_Initial": {
+            "model_type": "LinearRegression",
+            "filename": "NASA_SOH_Initial_model.joblib",
+            "features": [
+                "Ambient_Temperature_C",
+                "Voltage_Mean",
+                "Voltage_Min",
+                "Voltage_Max",
+                "Voltage_Std",
+                "Voltage_Start",
+                "Voltage_End",
+                "Voltage_Drop",
+                "Current_Mean",
+                "Current_Abs_Mean",
+                "Current_Min",
+                "Current_Max",
+                "Current_Std",
+                "Temperature_Mean",
+                "Temperature_Min",
+                "Temperature_Max",
+                "Temperature_Std"
+            ],
+            "training_records": 636
+        },
+        "SOH_Nominal": {
+            "model_type": "GradientBoostingRegressor",
+            "filename": "NASA_SOH_Nominal_model.joblib",
+            "features": [
+                "Ambient_Temperature_C",
+                "Voltage_Mean",
+                "Voltage_Min",
+                "Voltage_Max",
+                "Voltage_Std",
+                "Voltage_Start",
+                "Voltage_End",
+                "Voltage_Drop",
+                "Current_Mean",
+                "Current_Abs_Mean",
+                "Current_Min",
+                "Current_Max",
+                "Current_Std",
+                "Temperature_Mean",
+                "Temperature_Min",
+                "Temperature_Max",
+                "Temperature_Std"
+            ],
+            "training_records": 636
+        }
+    }
+}
